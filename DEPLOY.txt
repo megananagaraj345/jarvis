@@ -1,0 +1,5 @@
+FREE SHARING via GitHub
+1. Make a free repo at github.com. Upload everything in this folder (not the venv folder).
+2. Run BUILD_EXE.bat to make dist\JARVIS.exe, then attach it (or a zip) to a GitHub Release.
+3. Others: download, run INSTALL_WINDOWS.bat once, then START_JARVIS.bat.
+Jarvis controls the PC it runs on, so it cannot be hosted on Vercel/Netlify etc.
